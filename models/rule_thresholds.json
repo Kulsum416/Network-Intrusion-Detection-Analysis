@@ -1,0 +1,9 @@
+{
+  "serror_rate": 0.5,
+  "count_p95": 147.0,
+  "srv_count_p90": 105.0,
+  "dst_host_count_p90": 255.0,
+  "dst_host_srv_count_p05": 3.0,
+  "dst_host_srv_count_p50": 255.0,
+  "src_bytes_p99": 16787.0
+}

@@ -1,0 +1,126 @@
+{
+  "rule_based": {
+    "TP": 7037,
+    "TN": 9527,
+    "FP": 184,
+    "FN": 5796,
+    "accuracy": 0.7347409510290986,
+    "precision": 0.9745187647140285,
+    "recall": 0.5483519052442921,
+    "f1": 0.7018051261593697,
+    "detection_rate": 0.5483519052442921,
+    "false_positive_rate": 0.018947585212645453
+  },
+  "random_forest": {
+    "TP": 7880,
+    "TN": 9448,
+    "FP": 263,
+    "FN": 4953,
+    "accuracy": 0.7686302342086586,
+    "precision": 0.9677023210119121,
+    "recall": 0.6140419231668355,
+    "f1": 0.7513348588863463,
+    "detection_rate": 0.6140419231668355,
+    "false_positive_rate": 0.027082689733292142
+  },
+  "test_records": 22544,
+  "timing_seconds": {
+    "rule_based": 0.0812,
+    "random_forest": 0.175
+  },
+  "per_category_detection_rate": {
+    "DoS": {
+      "rule_based": 0.6929,
+      "random_forest": 0.7941,
+      "records": 7460
+    },
+    "Probe": {
+      "rule_based": 0.4581,
+      "random_forest": 0.739,
+      "records": 2421
+    },
+    "R2L": {
+      "rule_based": 0.2496,
+      "random_forest": 0.0558,
+      "records": 2885
+    },
+    "U2R": {
+      "rule_based": 0.5821,
+      "random_forest": 0.0896,
+      "records": 67
+    }
+  },
+  "training_seconds": 6.37,
+  "train_records": 125973,
+  "unseen_attacks": {
+    "unseen_records": 3750,
+    "unseen_types": 17,
+    "unseen_rule_dr": 0.2869333333333333,
+    "unseen_ml_dr": 0.23546666666666666,
+    "seen_records": 9083,
+    "seen_rule_dr": 0.656280964439062,
+    "seen_ml_dr": 0.7703401959704943
+  },
+  "top_features": [
+    {
+      "Feature": "src_bytes",
+      "Importance": 0.16221
+    },
+    {
+      "Feature": "dst_bytes",
+      "Importance": 0.08714
+    },
+    {
+      "Feature": "flag_SF",
+      "Importance": 0.06869
+    },
+    {
+      "Feature": "dst_host_srv_count",
+      "Importance": 0.04796
+    },
+    {
+      "Feature": "same_srv_rate",
+      "Importance": 0.04702
+    },
+    {
+      "Feature": "count",
+      "Importance": 0.0439
+    },
+    {
+      "Feature": "dst_host_same_srv_rate",
+      "Importance": 0.04148
+    },
+    {
+      "Feature": "diff_srv_rate",
+      "Importance": 0.04125
+    },
+    {
+      "Feature": "dst_host_serror_rate",
+      "Importance": 0.03794
+    },
+    {
+      "Feature": "dst_host_same_src_port_rate",
+      "Importance": 0.03134
+    },
+    {
+      "Feature": "dst_host_diff_srv_rate",
+      "Importance": 0.03
+    },
+    {
+      "Feature": "service_http",
+      "Importance": 0.02926
+    },
+    {
+      "Feature": "dst_host_srv_serror_rate",
+      "Importance": 0.02886
+    },
+    {
+      "Feature": "logged_in",
+      "Importance": 0.02594
+    },
+    {
+      "Feature": "srv_serror_rate",
+      "Importance": 0.02587
+    }
+  ]
+}
