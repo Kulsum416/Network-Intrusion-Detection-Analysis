@@ -6,6 +6,10 @@ A Streamlit web application that explores the NSL-KDD dataset, detects intrusion
 (1) documented rules and (2) a Random Forest model, and compares both on detection rate
 and false alarms. Results are stored in SQLite.
 
+## Dashboard Preview
+
+![Network Intrusion Detection Dashboard](docs/images/dashboard.png)
+
 | Stack | |
 |---|---|
 | Language | Python 3.10 - 3.12 |
