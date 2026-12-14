@@ -6,6 +6,8 @@ A cybersecurity micro project. It analyses the NSL-KDD network connection record
 (documented detection rules and a Random Forest model), compares both on **detection rate** and **false alarms**,
 stores the results in SQLite and shows everything in a Streamlit dashboard.
 
+## Dashboard Preview
+
 ![Dashboard](docs/images/dashboard.png)
 
 ## Problem Statement
